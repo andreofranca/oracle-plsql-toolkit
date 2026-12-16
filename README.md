@@ -13,6 +13,8 @@ Parte da série **Oracle na Prática**, publicada no [LinkedIn](https://www.link
 | [`03_tratamento_excecoes.sql`](scripts/03_tratamento_excecoes.sql) | Exceções nomeadas, `SQLERRM`, log de erros sem mascarar falha | EP. 22 — Exceção tratada não é erro resolvido |
 | [`04_tuning_estatisticas.sql`](scripts/04_tuning_estatisticas.sql) | Estatísticas, plano de execução e full scan evitável | EP. 14 — Estatísticas desatualizadas |
 | [`05_idempotencia.sql`](scripts/05_idempotencia.sql) | Reprocessamento seguro com chave de idempotência | EP. 19 — Idempotência |
+| [`06_dbms_scheduler_jobs.sql`](scripts/06_dbms_scheduler_jobs.sql) | Job noturno idempotente com DBMS_SCHEDULER e acompanhamento de falhas | — |
+| [`07_locks_deadlock.sql`](scripts/07_locks_deadlock.sql) | Diagnóstico de locks: quem bloqueia quem e leitura de deadlock | — |
 
 ## Como usar
 
