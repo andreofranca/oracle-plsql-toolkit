@@ -26,3 +26,18 @@ Parte da série **Oracle na Prática**, publicada no [LinkedIn](https://www.link
 
 André de Oliveira França — Especialista Oracle | Desenvolvedor Back-end Sênior.
 [LinkedIn](https://www.linkedin.com/in/andre-o-franca)
+
+## Arquitetura
+
+```mermaid
+flowchart LR
+    E[Episódios Oracle na Prática] --> S[Scripts PL/SQL comentados]
+    S --> B[(Oracle Database)]
+    S --> T[Toolkit reutilizável<br/>lote · exceções · tuning<br/>idempotência · jobs · locks]
+```
+
+## O que este projeto demonstra
+
+- PL/SQL de produção: processamento em lote, exceções com log, idempotência
+- Tuning e diagnóstico: estatísticas, locks e deadlock
+- Automação com DBMS_SCHEDULER e acompanhamento de falhas
